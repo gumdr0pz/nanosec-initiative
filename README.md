@@ -1,6 +1,6 @@
 # NanoSec Initiative 🇲🇾
 
-**Open-Source AI Red Team Initiative | Diterajui dari Malaysia**
+**Open-Source AI Red Team Initiative | Led from Malaysia**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Status](https://img.shields.io/badge/status-proposal-blue)]()
@@ -9,140 +9,140 @@
 
 ## 🎯 BLUF (Bottom Line Up Front)
 
-NanoSec adalah inisiatif *turnkey* open-source AI red teamer yang memposisikan **Aras Integrasi Sdn Bhd** sebagai peneraju komuniti keselamatan siber global.
+NanoSec is a turnkey open-source AI red teamer initiative that positions **Aras Integrasi Sdn Bhd** as the leader of a global cybersecurity community.
 
-### Model Operasi
+### Operating Model
 
-| Pihak | Sumbangan |
-|-------|-----------|
-| **Aras Integrasi** | API tokens, rangka kerja undang-undang, infrastruktur platform |
-| **Komuniti** | Penyelidikan, *tooling*, operasi sukarelawan |
-| **Penaja** | Dana operasi (RM 4.51 juta unjuran 18 bulan) |
+| Party | Contribution |
+|-------|--------------|
+| **Aras Integrasi** | API tokens, legal framework, platform infrastructure |
+| **Community** | Research, tooling, volunteer operations |
+| **Sponsors** | Fund entire operation (RM 4.51M projected over 18 months) |
 
-### Status Semasa
+### Current Status
 
-**Fasa 1 dalam permohonan:** Bajet RM 230,300, garis masa 3 bulan
-
----
-
-## 📋 Dokumen Utama
-
-- 📄 [Executive Summary](./EXECUTIVE_SUMMARY.md) — Ringkasan eksekutif lengkap dengan kewangan, KPI, dan garis masa
-- 📊 [Belanjawan Terperinci](./docs/BUDGET.md) — Pecahan kos terperinci (akan datang)
-- ⚖️ [Rangka Kerja Undang-Undang](./docs/LEGAL_FRAMEWORK.md) — *Terms of service*, *compliance*, *liability* (akan datang)
-- 🔧 [Dokumentasi Teknikal](./docs/TECHNICAL.md) — API *spec*, infrastruktur, *deployment* (akan datang)
+**Phase 1 under approval:** Budget RM 230,300, 3-month timeline
 
 ---
 
-## 💰 Ringkasan Kewangan
+## 📋 Key Documents
 
-### Bajet 18 Bulan
+- 📄 [Executive Summary](./EXECUTIVE_SUMMARY.md) — Complete proposal with financials, KPIs, and timeline
+- 📊 [Detailed Budget](./docs/BUDGET.md) — Cost breakdown (coming soon)
+- ⚖️ [Legal Framework](./docs/LEGAL_FRAMEWORK.md) — Terms of service, compliance, liability (coming soon)
+- 🔧 [Technical Documentation](./docs/TECHNICAL.md) — API spec, infrastructure, deployment (coming soon)
 
-| Kategori | Jumlah (MYR) |
+---
+
+## 💰 Financial Summary
+
+### 18-Month Budget
+
+| Category | Amount (MYR) |
 |----------|--------------|
-| Infrastruktur Platform | RM 1,880,000 |
-| Operasi Komuniti | RM 940,000 |
-| Pembangunan Alat | RM 752,000 |
-| Undang-undang & Compliance | RM 470,000 |
-| Pemasaran & Outreach | RM 376,000 |
-| Kontingensi (10%) | RM 94,000 |
-| **JUMLAH** | **RM 4,512,000** |
+| Platform Infrastructure | RM 1,880,000 |
+| Community Operations | RM 940,000 |
+| Tool Development | RM 752,000 |
+| Legal & Compliance | RM 470,000 |
+| Marketing & Outreach | RM 376,000 |
+| Contingency (10%) | RM 94,000 |
+| **TOTAL** | **RM 4,512,000** |
 
-### Fasa 1 (3 Bulan)
+### Phase 1 (3 Months)
 
-**Bajet diminta:** RM 230,300
+**Budget requested:** RM 230,300
 
-**Objektif:**
-- ✅ Lancar platform NanoSec (API, dokumentasi, *onboarding*)
-- ✅ Rekrut 100 ahli komuniti pengasas
-- ✅ Terbitkan 3 alat *red team* open-source pertama
-- ✅ Kumpul 5 penaja korporat
-- ✅ Anjurkan *hackathon* pelancaran (200+ peserta)
+**Objectives:**
+- ✅ Launch NanoSec platform (API, documentation, onboarding)
+- ✅ Recruit 100 founding community members
+- ✅ Publish first 3 open-source red team tools
+- ✅ Secure 5 corporate sponsors
+- ✅ Host launch hackathon (200+ participants)
 
 ---
 
-## 🏗️ Struktur Tadbir Urus
+## 🏗️ Governance Structure
 
 ### Aras Integrasi Sdn Bhd (1604085V)
-Syarikat induk Malaysia yang menyediakan:
-- Infrastruktur teknikal (API, *hosting*, *compute*)
-- Rangka kerja undang-undang dan *compliance*
-- Tadbir urus strategik dan hubungan penaja
-- Pemilikan IP teras dan *branding*
+Malaysian parent company providing:
+- Technical infrastructure (API, hosting, compute)
+- Legal framework and compliance
+- Strategic governance and sponsor relations
+- Core IP ownership and branding
 
-### Komuniti NanoSec
-Komuniti global yang terdiri daripada:
-- Penyelidik keselamatan AI
-- *Ethical hackers* dan *security researchers*
-- Pembangun *open-source*
-- Pakar *AI safety* dan *alignment*
+### NanoSec Community
+Global community consisting of:
+- AI security researchers
+- Ethical hackers and security researchers
+- Open-source developers
+- AI safety and alignment experts
 
 ---
 
-## 📅 Garis Masa
+## 📅 Timeline
 
 ```
-Fasa 1 (Bulan 1-3)   — RM 230,300
-  ├─ Persediaan infrastruktur + undang-undang
-  ├─ Pembangunan platform + dokumentasi
-  └─ Pelancaran + rekrutmen + hackathon
+Phase 1 (Months 1-3)   — RM 230,300
+  ├─ Infrastructure + legal setup
+  ├─ Platform development + documentation
+  └─ Launch + recruitment + hackathon
 
-Fasa 2 (Bulan 4-12)  — RM 2.26 juta
-  ├─ Skala operasi komuniti
-  ├─ Terbitkan 10+ alat open-source
-  └─ Kumpul penaja tambahan
+Phase 2 (Months 4-12)  — RM 2.26M
+  ├─ Scale community operations
+  ├─ Publish 10+ open-source tools
+  └─ Secure additional sponsors
 
-Fasa 3 (Bulan 13-18) — RM 2.02 juta
-  ├─ Konsolidasi kedudukan pasaran
-  ├─ Penerokaan peluang komersial
-  └─ Persediaan sustainability jangka panjang
+Phase 3 (Months 13-18) — RM 2.02M
+  ├─ Consolidate market position
+  ├─ Explore commercial opportunities
+  └─ Prepare for long-term sustainability
 ```
 
 ---
 
-## ✅ KPI Fasa 1
+## ✅ Phase 1 KPIs
 
-| Metrik | Sasaran |
-|--------|---------|
-| Ahli komuniti berdaftar | 100+ |
-| Alat *open-source* diterbitkan | 3+ |
-| Penaja korporat | 5+ |
-| Dana dikumpul untuk Fasa 2 | RM 1.5 juta+ |
-| Penyertaan *hackathon* | 200+ |
-| Liputan media | 10+ artikel |
-
----
-
-## 🚀 Penyertaan
-
-### Untuk Penyelidik
-Sertai komuniti kami untuk:
-- Akses kepada API *red teaming* terkini
-- Kolaborasi dengan pakar global
-- *Bounty* untuk penemuan dan alat
-- Pengiktirafan dan penerbitan
-
-### Untuk Penaja Korporat
-Sokong inisiatif ini untuk:
-- Akses awal kepada alat dan penemuan
-- Pengaruh terhadap hala tuju penyelidikan
-- *Brand visibility* dalam komuniti keselamatan siber
-- Rangkaian dengan bakat premium
-
-**Hubungi:** valkyrie@chainsentry.arasintegrasi.ai
+| Metric | Target |
+|--------|--------|
+| Registered community members | 100+ |
+| Open-source tools published | 3+ |
+| Corporate sponsors | 5+ |
+| Funds raised for Phase 2 | RM 1.5M+ |
+| Hackathon participation | 200+ |
+| Media coverage | 10+ articles |
 
 ---
 
-## ⚖️ Pelesenan
+## 🚀 Participation
 
-NanoSec Initiative dikendalikan di bawah:
-- **Kod sumber:** MIT License
-- **Dokumentasi:** Creative Commons BY-SA 4.0
-- **Jenama NanoSec:** Hak cipta Aras Integrasi Sdn Bhd
+### For Researchers
+Join our community to access:
+- Cutting-edge red teaming APIs
+- Collaboration with global experts
+- Bounties for discoveries and tools
+- Recognition and publication opportunities
+
+### For Corporate Sponsors
+Support this initiative to gain:
+- Early access to tools and findings
+- Influence over research direction
+- Brand visibility in cybersecurity community
+- Networking with premium talent
+
+**Contact:** valkyrie@chainsentry.arasintegrasi.ai
 
 ---
 
-## 📞 Hubungan
+## ⚖️ Licensing
+
+NanoSec Initiative operates under:
+- **Source code:** MIT License
+- **Documentation:** Creative Commons BY-SA 4.0
+- **NanoSec branding:** Copyright Aras Integrasi Sdn Bhd
+
+---
+
+## 📞 Contact
 
 **Aras Integrasi Sdn Bhd (1604085V)**  
 📧 valkyrie@chainsentry.arasintegrasi.ai  
@@ -151,4 +151,4 @@ NanoSec Initiative dikendalikan di bawah:
 
 ---
 
-*NanoSec — Memimpin masa depan AI safety, diterajui dari Malaysia.* 🇲🇾
+*NanoSec — Leading the future of AI safety, from Malaysia.* 🇲🇾
