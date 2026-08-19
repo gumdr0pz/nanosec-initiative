@@ -1,0 +1,14 @@
+# Hard OPSEC boundary — secrets never enter this repo
+.env
+auth.json
+state.db
+state.db-shm
+state.db-wal
+sessions/
+logs/
+channel_directory.json
+gateway.pid
+gateway.lock
+*.lock
+models_dev_cache.json
+ollama_cloud_models_cache.json

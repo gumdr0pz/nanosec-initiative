@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/home/mtadmin/.hermes/logs/curator/20260816-193910",
+  "last_run_at": "2026-08-16T20:18:05.917936+00:00",
+  "last_run_duration_seconds": 2360.676103,
+  "last_run_summary": "auto: no changes; llm: ## Curator pass complete\n\n### What I found\n\nThis is the 10th curator run. The hard consolidation work happened in previous passes — `.archive/` already holds 19 absorbed skills (github-*, ascii-art/ascii-video, manim-video, research-paper-w…",
+  "last_run_summary_shown_at": null,
+  "paused": false,
+  "run_count": 10
+}
